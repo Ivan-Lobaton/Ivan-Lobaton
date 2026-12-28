@@ -31,7 +31,7 @@
 <p align="center">
   <a href="mailto:ivan.lobaton.co@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="48" alt="Gmail" /></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/ivan-lobaton/"><img src="https://skillicons.dev/icons?i=linkedin" height="48" alt="LinkedIn" /></a>&nbsp;&nbsp;
-  <a href="https://www.instagram.com/ivanlobaton_/"><img src="https://skillicons.dev/icons?i=instagram" height="48" alt="Instagram" /></a>&nbsp;&nbsp;
+  <a href="https://www.instagram.com/ivan.lobaton_/"><img src="https://skillicons.dev/icons?i=instagram" height="48" alt="Instagram" /></a>&nbsp;&nbsp;
 </p>
  
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D47A1,100:58A6FF&height=110&section=footer" width="100%" alt="" />
